@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3f6fc;
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+.navbar {
+    background: #172554;
+    padding: 16px 0;
+}
+
+.hero {
+    margin: 20px 0 35px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #172554;
+}
+
+.hero p {
+    color: #64748b;
+    margin-top: 12px;
+}
+
+.setup-card,
+.quiz-card,
+.result-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+}
+
+.setup-card {
+    max-width: 550px;
+}
+
+.form-select {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.btn {
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.timer {
+    background: #fee2e2;
+    color: #dc2626;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 8px;
+}
+
+.progress {
+    height: 9px;
+    border-radius: 20px;
+}
+
+.quiz-card {
+    max-width: 850px;
+    margin: auto;
+}
+
+.quiz-card h4 {
+    line-height: 1.6;
+    font-weight: 700;
+}
+
+.option {
+    padding: 15px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    background: #eff6ff;
+    border-color: #2563eb;
+}
+
+.option.selected {
+    background: #dbeafe;
+    border: 2px solid #2563eb;
+}
+
+.score-circle {
+    width: 150px;
+    height: 150px;
+    border: 9px solid #2563eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 25px auto;
+}
+
+.score-circle span {
+    font-size: 40px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+.score-circle small {
+    color: #64748b;
+}
+
+.result-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.result-card {
+    max-width: 650px;
+    margin: auto;
+}
+
+.review-item {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border-left: 5px solid #cbd5e1;
+}
+
+.review-correct {
+    border-left-color: #16a34a;
+}
+
+.review-wrong {
+    border-left-color: #dc2626;
+}
+
+footer {
+    color: #64748b;
+}
+
+@media(max-width: 576px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .setup-card,
+    .quiz-card,
+    .result-card {
+        padding: 20px;
+    }
+
+    .navbar .container {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
